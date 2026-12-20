@@ -28,3 +28,7 @@
 - Intended product version: `3.0.0`.
 - Source migration, CI validation, and staging verification are not yet confirmed complete.
 - No production promotion has been performed by this README initialization.
+
+## Staging snapshot branch
+
+This branch preserves the public staging build for rollback and release review. It is not a production deployment. See RELEASE-SNAPSHOT.md. The live production branch remains unchanged.
